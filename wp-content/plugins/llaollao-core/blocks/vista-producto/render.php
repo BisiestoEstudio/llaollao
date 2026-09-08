@@ -49,6 +49,15 @@ if ( '' === $alergenos_lbl ) {
 	$alergenos_lbl = __( 'Alérgenos', 'llaollao-core' );
 }
 
+// WordPress rellena el default del block.json en $attributes antes de que
+// esto se ejecute, así que $alergenos_lbl nunca llega vacío: por eso hace
+// falta pasarlo por pll__() siempre, no solo cuando esté vacío. Si el
+// editor ha personalizado el texto, pll__() no encuentra coincidencia
+// registrada y lo devuelve tal cual, sin tocarlo.
+if ( function_exists( 'pll__' ) ) {
+	$alergenos_lbl = pll__( $alergenos_lbl );
+}
+
 // --- Padre y hermanos del padre --------------------------------------------
 // El padre marcado, y sus hermanos (comparten el abuelo de $post_id) que
 // además comparten con él al menos un término de "tipo".
