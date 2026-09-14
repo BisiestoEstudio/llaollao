@@ -13,9 +13,26 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Devuelve el ID de la página configurada como "Carta" (0 si no hay).
+ *
+ * La opción guarda un único ID (el de una traducción concreta). Con
+ * Polylang activo, $resolve_language la sustituye por el ID de la
+ * traducción del idioma actual, para que el "volver" apunte a la Carta
+ * del visitante y no siempre a la del idioma en que se guardó el ajuste.
+ * El propio desplegable de Ajustes pasa false para seguir mostrando y
+ * guardando el ID tal cual está en la opción.
  */
-function llao_get_carta_page_id() {
-	return (int) get_option( 'llao_carta_page_id', 0 );
+function llao_get_carta_page_id( $resolve_language = true ) {
+	$page_id = (int) get_option( 'llao_carta_page_id', 0 );
+
+	if ( $resolve_language && $page_id && function_exists( 'pll_get_post' ) ) {
+		$translated = pll_get_post( $page_id, pll_current_language() );
+
+		if ( $translated ) {
+			$page_id = $translated;
+		}
+	}
+
+	return $page_id;
 }
 
 /**
@@ -163,7 +180,7 @@ function llao_field_carta_page() {
 	wp_dropdown_pages( array(
 		'name'              => 'llao_carta_page_id',
 		'id'                => 'llao_carta_page_id',
-		'selected'          => llao_get_carta_page_id(),
+		'selected'          => llao_get_carta_page_id( false ),
 		'show_option_none'  => __( '— Selecciona una página —', 'llaollao-core' ),
 		'option_none_value' => '0',
 	) );
