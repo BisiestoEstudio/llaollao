@@ -15,13 +15,13 @@
    overflow-x: auto;
    overflow-y: hidden;
    cursor: grab;
-   scrollbar-width: none; /* Firefox */
+   scrollbar-width: none;
    -webkit-overflow-scrolling: touch;
    overscroll-behavior-x: contain;
 }
 
 .wp-block-llaollao-image-slider .llao-slider__track::-webkit-scrollbar {
-   display: none; /* Chrome/Safari */
+   display: none;
 }
 
 .wp-block-llaollao-image-slider:not(.alignfull) .llao-slider__track {
@@ -30,7 +30,7 @@
 
 .wp-block-llaollao-image-slider.alignfull .llao-slider__track::before {
    content: "";
-   flex: 0 0 2.5rem; /* 40px */
+   flex: 0 0 2.5rem;
    align-self: stretch;
 }
 

@@ -36,13 +36,13 @@
 	overflow-x: auto;
 	overflow-y: hidden;
 	overscroll-behavior-x: contain;
-	scrollbar-width: none; /* Firefox */
+	scrollbar-width: none;
 	-webkit-overflow-scrolling: touch;
 	cursor: grab;
 }
 
 .wp-block-llaollao-vista-producto-simple .llao-vp__tipos-track::-webkit-scrollbar {
-	display: none; /* Chrome/Safari */
+	display: none;
 }
 
 .wp-block-llaollao-vista-producto-simple:not(.alignfull) .llao-vp__tipos-track {
@@ -95,9 +95,6 @@
 	padding-top: 0.25rem;
 }
 
-/* Igual que .llao-vp__tipos-track: si hay muchos hermanos, la fila se sale
-   por la derecha hasta el borde de la pantalla en vez de quedarse dentro del
-   ancho del contenido. */
 .wp-block-llaollao-vista-producto-simple:not(.alignfull) .llao-vp__hermanos {
 	margin-right: calc(50% - 50vw);
 }
@@ -202,7 +199,7 @@
 }
 
 .wp-block-llaollao-vista-producto-simple .llao-vp__alergenos-label::-webkit-details-marker {
-	display: none; /* y en Safari/Chrome */
+	display: none;
 }
 
 .wp-block-llaollao-vista-producto-simple .llao-vp__alergenos-label::after {

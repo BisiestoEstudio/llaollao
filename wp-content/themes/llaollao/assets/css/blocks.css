@@ -1,8 +1,3 @@
-/*
-var(--wp--preset--font-family--neue-haas-grotesk-text-pro)
-var(--wp--preset--font-family--souvenir-std)
-var(--wp--preset--font-family--bree)
- */
 html {
 	scroll-behavior: smooth;
 	overflow-y: scroll;
@@ -72,27 +67,16 @@ h5,
 	border-radius: 0.563rem;
 }
 
-/* Estilo "Redondeado" de core/image: por defecto WordPress lo deja
-   circular (border-radius:9999px), pero la regla de arriba ya lo pisa (más
-   especificidad que el :where() de WP); esta lo deja explícito en 9px en
-   vez de depender de esa coincidencia. */
 .wp-block-image.is-style-rounded img {
 	border-radius: 9px;
 }
 
-/* Opción "Ocultar en móvil" del bloque core/spacer (ver
-   assets/js/spacer-hide-mobile.js). */
 @media (max-width: 768px) {
 	.wp-block-spacer.is-hidden-mobile {
 		display: none !important;
 	}
 }
 
-/* Opción "Zoom con hover" del bloque core/image (ver
-   assets/js/image-hover-zoom.js). overflow:hidden en el wrapper para que la
-   imagen ampliada no se salga de su caja; el wrapper necesita el mismo
-   border-radius que la imagen, si no, el recorte se hace en ángulo recto y
-   las esquinas redondeadas desaparecen durante el hover. */
 .wp-block-image.has-hover-zoom {
 	overflow: hidden;
 	border-radius: 0.563rem;
@@ -143,7 +127,7 @@ h5,
 }
 
 .single-post__category {
-	margin-top: 0.75rem; /* 12px entre título y categoría */
+	margin-top: 0.75rem;
 	text-align: center;
 	color: var(--wp--preset--color--marron);
 	font-family: var(--wp--preset--font-family--souvenir-std);
@@ -160,9 +144,6 @@ h5,
 	margin-bottom: 2.75rem;
 }
 
-/* Texto corrido de la entrada en Souvenir. Va sobre los propios elementos de
-   texto (no sobre .single-post__content entero) para no pisar los headings
-   que pueda haber dentro, que se quedan en Bree (theme.json). */
 .single-post__content p,
 .single-post__content li,
 .single-post__content blockquote,
@@ -357,7 +338,7 @@ h5,
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	padding: 0.4375rem 1.125rem; /* 7px / 18px */
+	padding: 0.4375rem 1.125rem;
 	border-radius: 100px;
 	border: 1px solid var(--wp--preset--color--marron);
 	color: var(--wp--preset--color--marron);
@@ -405,12 +386,12 @@ h5,
 	color: var(--wp--preset--color--blanco);
 	white-space: inherit;
 	pointer-events: none;
-	clip-path: inset(0 0 100% 0); /* oculto, anclado arriba */
+	clip-path: inset(0 0 100% 0);
 	transition: clip-path 0.45s ease;
 }
 
 .button-tag[data-text]:hover::after {
-	clip-path: inset(0 0 0 0); /* se revela de arriba abajo */
+	clip-path: inset(0 0 0 0);
 }
 
 .wp-block-button.button-tag .wp-block-button__link::after {
@@ -716,7 +697,6 @@ input[type="checkbox"] {
 	-webkit-appearance: none;
 	box-sizing: border-box;
 	position: relative;
-	/* Que no lo encoja ni lo estire el flex de la etiqueta. */
 	flex: 0 0 auto;
 	width: 36px;
 	height: 20px;
@@ -764,7 +744,6 @@ input[type="checkbox"]:focus-visible {
 	border-radius: 0.5rem;
 }
 
-/* Gutenberg */
 .wp-block-columns.is-style-centered,
 :root :where(.is-layout-constrained > :last-child.wp-block-columns.is-style-centered),
 :root :where(.is-layout-constrained)>.wp-block-columns.is-style-centered {
@@ -786,8 +765,6 @@ input[type="checkbox"]:focus-visible {
 .wp-block-media-text>.wp-block-media-text__content>* {
 	margin-block-start: 1.5rem;
 }
-
-/* End Gutenberg */
 
 .site-footer.alignfull {
 	width: calc(100vw - 40px);
@@ -823,8 +800,6 @@ input[type="checkbox"]:focus-visible {
 	font-weight: 700;
 }
 
-/* Navegación del footer (bloque core/navigation vertical). La lista interna la
-   monta el propio bloque; aquí solo afinamos el gap entre enlaces. */
 .site-footer__menu .wp-block-navigation__container {
 	gap: .5rem;
 }

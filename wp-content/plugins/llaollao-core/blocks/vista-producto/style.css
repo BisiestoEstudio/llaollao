@@ -39,13 +39,13 @@
 	overflow-x: auto;
 	overflow-y: hidden;
 	overscroll-behavior-x: contain;
-	scrollbar-width: none; /* Firefox */
+	scrollbar-width: none;
 	-webkit-overflow-scrolling: touch;
 	cursor: grab;
 }
 
 .wp-block-llaollao-vista-producto .llao-vista__tipos-track::-webkit-scrollbar {
-	display: none; /* Chrome/Safari */
+	display: none;
 }
 
 .wp-block-llaollao-vista-producto:not(.alignfull) .llao-vista__tipos-track {
@@ -101,17 +101,17 @@
 	min-width: 0;
 	display: flex;
 	flex-wrap: nowrap;
-	gap: 0.625rem; /* 10px */
+	gap: 0.625rem;
 	overflow-x: auto;
 	overflow-y: hidden;
 	overscroll-behavior-x: contain;
-	scrollbar-width: none; /* Firefox */
+	scrollbar-width: none;
 	-webkit-overflow-scrolling: touch;
 	cursor: grab;
 }
 
 .wp-block-llaollao-vista-producto .llao-vista__siblings-track::-webkit-scrollbar {
-	display: none; /* Chrome/Safari */
+	display: none;
 }
 
 .wp-block-llaollao-vista-producto:not(.alignfull) .llao-vista__siblings-track {
@@ -244,9 +244,6 @@
 	min-width: 0;
 }
 
-/* Escritorio: las piezas se superponen (position:absolute) y se cruzan con un
-   fundido; la activa pasa a position:relative para que sea ella la que
-   determine el alto real del stage (así no hace falta calcularlo por JS). */
 .wp-block-llaollao-vista-producto .llao-vista__media {
 	display: block;
 	position: absolute;
@@ -409,7 +406,7 @@
 		gap: 0.5rem;
 		overflow: visible;
 		direction: ltr;
-		padding-inline: 1.5rem; /* 24px */
+		padding-inline: 1.5rem;
 	}
 
 	.wp-block-llaollao-vista-producto .llao-vista__thumb {

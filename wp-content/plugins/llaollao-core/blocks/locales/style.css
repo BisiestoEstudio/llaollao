@@ -27,7 +27,7 @@
 	grid-area: header;
 	display: flex;
 	align-items: center;
-	gap: 0.625rem; /* 10px */
+	gap: 0.625rem;
 }
 
 .wp-block-llaollao-locales .llao-locales__search,
@@ -152,7 +152,7 @@
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	align-content: start;
-	gap: 0.625rem; /* 10px */
+	gap: 0.625rem;
 	max-width: 300px;
 }
 

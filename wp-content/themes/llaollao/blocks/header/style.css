@@ -124,9 +124,6 @@ header.wp-block-template-part.is-over-hero {
 	transition: opacity 0.25s ease;
 }
 
-/* El fondo (arriba) ocupa toda la pantalla; el contenido (listado + panel)
-   se limita al mismo ancho que .site-header__bar, para que no se vea a
-   ancho completo. */
 .site-header__menu-inner {
 	width: 100%;
 	max-width: 1280px;
@@ -142,9 +139,6 @@ header.wp-block-template-part.is-over-hero {
 	pointer-events: auto;
 }
 
-/* Mitad izquierda: el listado de siempre, ahora al 60% del ancho.
-   box-sizing: border-box porque el tema no lo pone global (ver theme-no-
-   global-border-box): si no, el padding se suma encima y desborda. */
 .site-header__menu-left {
 	box-sizing: border-box;
 	flex: 0 0 40%;
@@ -178,8 +172,6 @@ header.wp-block-template-part.is-over-hero {
 	font-weight: 700;
 }
 
-/* Mitad derecha: contenedor de paneles apilados; el hover en un item de la
-   izquierda añade .is-active al panel con el mismo data-menu-item (JS). */
 .site-header__menu-right {
 	box-sizing: border-box;
 	position: relative;
@@ -211,8 +203,6 @@ header.wp-block-template-part.is-over-hero {
 	}
 }
 
-/* Panel "Grid": 3 columnas, igual que el bloque Landing (centro sube, lados
-   bajan; cada pista duplicada x2 para el loop sin costura). */
 .site-header__panel-grid {
 	display: grid;
 	grid-template-columns: repeat(3, 1fr);
@@ -245,9 +235,6 @@ header.wp-block-template-part.is-over-hero {
 	border-radius: 8px;
 }
 
-/* Panel "Scroll vertical": una columna, zigzag (izq/der alternando), centrada
-   en el panel (la columna tiene ancho propio; si no, ocupa todo el ancho
-   disponible y el zigzag queda pegado a los bordes en vez de como bloque). */
 .site-header__panel-scroll-vertical {
 	height: 100%;
 	overflow: hidden;
@@ -281,8 +268,6 @@ header.wp-block-template-part.is-over-hero {
 	max-width: fit-content;
 }
 
-/* Panel "Scroll oblicuo": una columna a 15°. El wrapper va sobredimensionado
-   (inset negativo) para que, al rotar, no queden huecos en las esquinas. */
 .site-header__panel-scroll-oblique {
 	position: relative;
 	height: 100%;
@@ -319,11 +304,6 @@ header.wp-block-template-part.is-over-hero {
 	border-radius: 12px;
 }
 
-/* Panel de hijos: dos columnas independientes con scroll continuo (mismo
-   keyframe que Grid/Scroll vertical/Scroll oblicuo, pista duplicada x2 en
-   PHP para el loop sin costura). Los nombres bajan (animation-direction
-   reverse) y las imágenes suben (dirección normal del keyframe), a la misma
-   velocidad (30s). */
 .site-header__panel-children {
 	height: 100%;
 	display: flex;
@@ -384,11 +364,6 @@ header.wp-block-template-part.is-over-hero {
 	border-radius: 8px;
 }
 
-/* Panel "Imagen destacada": pila de cartas (las imágenes de la Galería),
-   cada una con su propia rotación fija (--llao-card-rot, ver menu-panels.php)
-   para que parezcan un poco desordenadas. Tamaño de carta fijo (con
-   object-fit:cover) para que la pila quede uniforme aunque las imágenes
-   originales tengan proporciones distintas. */
 .site-header__panel-featured {
 	height: 100%;
 	display: flex;
@@ -418,8 +393,6 @@ header.wp-block-template-part.is-over-hero {
 	transition-delay: var(--llao-card-delay, 0s);
 }
 
-/* .is-active la pone view.js en el panel al hacer hover del item del menú
-   (mismo mecanismo que el resto de paneles). */
 .site-header__menu-panel.is-active .site-header__panel-featured-img {
 	opacity: 1;
 	transform: rotate(var(--llao-card-rot, 0deg)) scale(1);
