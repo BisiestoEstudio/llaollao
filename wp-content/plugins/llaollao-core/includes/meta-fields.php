@@ -135,9 +135,21 @@ function llao_register_local_meta() {
 	// un local ya existente, así que no debe tocarse a mano.
 	$texto( 'llao_local_codigo' );
 
+	// id_pos: identificador que da llaollao para el JSON de franquicias, sin
+	// relación con el "Código de tienda" de Google. No lo toca el importador
+	// del CSV: se rellena a mano, local a local, desde el panel de campos
+	// personalizados del editor.
+	$texto( 'llao_local_id_pos' );
+
 	// Dirección completa, ya montada a partir de las columnas del CSV. Es la
 	// cadena que se envía a geocodificar.
 	$texto( 'llao_local_direccion' );
+
+	// Código postal y provincia (Área administrativa de Google), aparte de la
+	// dirección: el CSV ya las trae, pero hasta ahora solo se usaban para
+	// montar llao_local_direccion y se descartaban.
+	$texto( 'llao_local_cp' );
+	$texto( 'llao_local_provincia' );
 
 	// Coordenadas y calidad del resultado que devolvió Google (ROOFTOP,
 	// GEOMETRIC_CENTER, APPROXIMATE…). La precisión se guarda para poder
@@ -216,3 +228,50 @@ function llao_product_fields_assets() {
 		true
 	);
 }
+
+/**
+ * Acciones en lote del listado de Locales: poner "club" a Sí o a No.
+ */
+add_filter( 'bulk_actions-edit-local', function ( $acciones ) {
+	$acciones['llao_club_si'] = __( 'Añadir al club', 'llaollao-core' );
+	$acciones['llao_club_no'] = __( 'Quitar del club', 'llaollao-core' );
+	return $acciones;
+} );
+
+add_filter( 'handle_bulk_actions-edit-local', function ( $redirect, $accion, $ids ) {
+	if ( ! in_array( $accion, array( 'llao_club_si', 'llao_club_no' ), true ) ) {
+		return $redirect;
+	}
+
+	$valor      = 'llao_club_si' === $accion;
+	$actualizados = 0;
+	foreach ( $ids as $id ) {
+		if ( current_user_can( 'edit_post', $id ) ) {
+			update_post_meta( $id, 'llao_local_club', $valor );
+			$actualizados++;
+		}
+	}
+
+	return add_query_arg(
+		array(
+			'llao_club_actualizados' => $actualizados,
+			'llao_club_valor'        => (int) $valor,
+		),
+		$redirect
+	);
+}, 10, 3 );
+
+add_action( 'admin_notices', function () {
+	if ( ! isset( $_GET['llao_club_actualizados'] ) ) {
+		return;
+	}
+
+	$n = (int) $_GET['llao_club_actualizados'];
+	$texto = ! empty( $_GET['llao_club_valor'] )
+		/* translators: %d: número de locales */
+		? _n( '%d local añadido al club.', '%d locales añadidos al club.', $n, 'llaollao-core' )
+		/* translators: %d: número de locales */
+		: _n( '%d local quitado del club.', '%d locales quitados del club.', $n, 'llaollao-core' );
+
+	printf( '<div class="notice notice-success is-dismissible"><p>%s</p></div>', esc_html( sprintf( $texto, $n ) ) );
+} );

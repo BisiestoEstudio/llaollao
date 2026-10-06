@@ -80,3 +80,69 @@ add_filter( 'pll_get_taxonomies', function( $taxonomies, $is_settings ) {
 	}
 	return $taxonomies;
 }, 10, 2 );
+
+/**
+ * Campo "Orden API" del tipo (term meta `llao_orden_api`).
+ *
+ * Cuando un producto tiene varios tipos, /rest/productos-rest/ devuelve como
+ * "categoria" el de menor número (1 antes que 2, 2 antes que 3…). Los tipos
+ * sin número van después de los que lo tienen.
+ */
+add_action( 'init', function() {
+	register_term_meta( 'tipo', 'llao_orden_api', array(
+		'type'              => 'integer',
+		'single'            => true,
+		'show_in_rest'      => true,
+		'sanitize_callback' => 'absint',
+	) );
+} );
+
+add_action( 'tipo_add_form_fields', function() {
+	?>
+	<div class="form-field">
+		<label for="llao_orden_api"><?php esc_html_e( 'Orden API', 'llaollao-core' ); ?></label>
+		<input type="number" min="1" step="1" name="llao_orden_api" id="llao_orden_api" value="">
+		<p><?php esc_html_e( 'Si un producto tiene varios tipos, la API devuelve primero el de número menor (1 antes que 2). Vacío = al final.', 'llaollao-core' ); ?></p>
+	</div>
+	<?php
+} );
+
+add_action( 'tipo_edit_form_fields', function( $term ) {
+	$valor = get_term_meta( $term->term_id, 'llao_orden_api', true );
+	?>
+	<tr class="form-field">
+		<th scope="row"><label for="llao_orden_api"><?php esc_html_e( 'Orden API', 'llaollao-core' ); ?></label></th>
+		<td>
+			<input type="number" min="1" step="1" name="llao_orden_api" id="llao_orden_api" value="<?php echo esc_attr( $valor ); ?>">
+			<p class="description"><?php esc_html_e( 'Si un producto tiene varios tipos, la API devuelve primero el de número menor (1 antes que 2). Vacío = al final.', 'llaollao-core' ); ?></p>
+		</td>
+	</tr>
+	<?php
+} );
+
+function llao_save_tipo_orden_api( $term_id ) {
+	if ( ! isset( $_POST['llao_orden_api'] ) || ! current_user_can( 'manage_categories' ) ) {
+		return;
+	}
+	$orden = absint( $_POST['llao_orden_api'] );
+	if ( $orden ) {
+		update_term_meta( $term_id, 'llao_orden_api', $orden );
+	} else {
+		delete_term_meta( $term_id, 'llao_orden_api' );
+	}
+}
+add_action( 'created_tipo', 'llao_save_tipo_orden_api' );
+add_action( 'edited_tipo', 'llao_save_tipo_orden_api' );
+
+add_filter( 'manage_edit-tipo_columns', function( $columns ) {
+	$columns['llao_orden_api'] = __( 'Orden API', 'llaollao-core' );
+	return $columns;
+} );
+
+add_filter( 'manage_tipo_custom_column', function( $content, $column, $term_id ) {
+	if ( 'llao_orden_api' === $column ) {
+		$orden = get_term_meta( $term_id, 'llao_orden_api', true );
+		return $orden ? (string) (int) $orden : '—';
+	}
+	return $content;
+}, 10, 3 );

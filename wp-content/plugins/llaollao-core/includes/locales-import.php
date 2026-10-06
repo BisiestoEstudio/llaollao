@@ -402,6 +402,8 @@ function llao_locales_importar( array $plan, $forzar = false ) {
 
 		// Campos que manda el CSV.
 		update_post_meta( $id, 'llao_local_direccion', $direccion );
+		update_post_meta( $id, 'llao_local_cp', $fila['cp'] );
+		update_post_meta( $id, 'llao_local_provincia', $fila['area'] );
 		foreach ( $fila['horarios'] as $dia => $valor ) {
 			update_post_meta( $id, 'llao_local_horario_' . $dia, $valor );
 		}

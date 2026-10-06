@@ -1,0 +1,576 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Llaollao Core\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-31 11:01+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.8; wp-7.1; php-8.2.33\n"
+"X-Domain: llaollao-core"
+
+#: includes/settings.php:110
+msgid "(definida en wp-config.php)"
+msgstr ""
+
+#: includes/locales-import.php:546
+msgid "(sin detalle)"
+msgstr ""
+
+#: includes/taxonomies.php:47
+msgid "Actualizar país"
+msgstr ""
+
+#: includes/taxonomies.php:23
+msgid "Actualizar tipo"
+msgstr ""
+
+#: includes/settings.php:32
+msgid "Ajustes de Llaollao"
+msgstr ""
+
+#: blocks/vista-producto-simple/render.php:46
+#: blocks/vista-producto/render.php:49
+msgid "Alérgenos"
+msgstr ""
+
+#. 1: a la papelera, 2: total en ámbito, 3: porcentaje del tope.
+#: includes/locales-import.php:737
+#, php-format
+msgid ""
+"Atención: se enviarían %1$d de %2$d locales a la papelera, más del %3$d%% "
+"del total. Suele ser señal de un archivo incompleto."
+msgstr ""
+
+#: includes/post-types.php:38 includes/post-types.php:70
+msgid "Añadir nuevo"
+msgstr ""
+
+#: includes/post-types.php:71
+msgid "Añadir nuevo local"
+msgstr ""
+
+#: includes/taxonomies.php:48
+msgid "Añadir nuevo país"
+msgstr ""
+
+#: includes/post-types.php:39
+msgid "Añadir nuevo producto"
+msgstr ""
+
+#: includes/taxonomies.php:24
+msgid "Añadir nuevo tipo"
+msgstr ""
+
+#. Author of the plugin
+msgid "Bisiesto Estudio"
+msgstr ""
+
+#: blocks/landing/block.json:1
+msgctxt "block description"
+msgid ""
+"Dos columnas: a la izquierda una zona libre y a la derecha tres columnas de "
+"imágenes en movimiento continuo. Pensado para la 404 y la página de gracias."
+msgstr ""
+
+#: blocks/vista-producto/block.json:1
+msgctxt "block description"
+msgid ""
+"Elige un producto y pinta su ficha donde quieras: arriba la nube de "
+"etiquetas de Tipo y los hermanos como etiquetas, y debajo dos columnas. A la "
+"izquierda título, descripción, variantes y alérgenos; a la derecha la "
+"galería de recursos, con la imagen grande y una tira vertical al lado para "
+"cambiarla. Todo sale de los campos del producto, así que puede ir dentro del "
+"propio producto."
+msgstr ""
+
+#: blocks/vista-producto-simple/block.json:1
+msgctxt "block description"
+msgid ""
+"Elige un producto y pinta su ficha: la nube de etiquetas de Tipo, el título "
+"de su producto padre, la fila de hermanos y, debajo, dos columnas con el "
+"título, la descripción y los alérgenos a la izquierda y el primer recurso a "
+"la derecha."
+msgstr ""
+
+#: blocks/image-slider/block.json:1
+msgctxt "block description"
+msgid ""
+"Fila de imágenes en horizontal. Todas comparten el alto y cada una guarda su "
+"propia proporción, así que el ancho lo marca su aspect-ratio. Las que no "
+"caben se pierden por la derecha y la fila se arrastra con el ratón."
+msgstr ""
+
+#: blocks/breadcrumbs/block.json:1
+msgctxt "block description"
+msgid ""
+"Migas de pan del producto: Carta / Productos / Tipo / Nombre del producto."
+msgstr ""
+
+#: blocks/carta/block.json:1
+msgctxt "block description"
+msgid ""
+"Nube de etiquetas de Tipo arriba y, debajo, los productos en una rejilla de "
+"tres columnas cuadradas; la primera abre a doble tamaño (2x2). Las etiquetas "
+"ocultan o muestran las cards de ese tipo."
+msgstr ""
+
+#: blocks/grid-links/block.json:1
+msgctxt "block description"
+msgid ""
+"Rejilla de enlaces a tres columnas: cada uno con imagen de fondo y título "
+"centrado. Encima, una zona libre para lo que haga falta."
+msgstr ""
+
+#: blocks/faqs/block.json:1
+msgctxt "block description"
+msgid "Sección de preguntas frecuentes con zona de cabecera libre."
+msgstr ""
+
+#: blocks/image-slider-item/block.json:1
+msgctxt "block description"
+msgid ""
+"Una imagen del slider, con su proporción propia (o la original del archivo) "
+"y su punto focal."
+msgstr ""
+
+#: blocks/carta/block.json:1
+msgctxt "block title"
+msgid "Carta"
+msgstr ""
+
+#: blocks/faqs/block.json:1
+msgctxt "block title"
+msgid "FAQs"
+msgstr ""
+
+#: blocks/grid-links/block.json:1
+msgctxt "block title"
+msgid "Grid links"
+msgstr ""
+
+#: blocks/landing/block.json:1
+msgctxt "block title"
+msgid "Landing"
+msgstr ""
+
+#: blocks/breadcrumbs/block.json:1
+msgctxt "block title"
+msgid "Migas de pan"
+msgstr ""
+
+#: blocks/image-slider/block.json:1
+msgctxt "block title"
+msgid "Slider de imágenes"
+msgstr ""
+
+#: blocks/image-slider-item/block.json:1
+msgctxt "block title"
+msgid "Slider · imagen"
+msgstr ""
+
+#: blocks/vista-producto-simple/block.json:1
+msgctxt "block title"
+msgid "Vista producto"
+msgstr ""
+
+#: blocks/vista-producto/block.json:1
+msgctxt "block title"
+msgid "Vista producto con slide vertical"
+msgstr ""
+
+#: includes/post-types.php:75
+msgid "Buscar locales"
+msgstr ""
+
+#: includes/taxonomies.php:50
+msgid "Buscar países"
+msgstr ""
+
+#: includes/post-types.php:43
+msgid "Buscar productos"
+msgstr ""
+
+#: includes/taxonomies.php:26
+msgid "Buscar tipos"
+msgstr ""
+
+#: blocks/breadcrumbs/render.php:39
+msgid "Carta"
+msgstr ""
+
+#: includes/settings.php:98
+msgid "Clave de Geocoding API"
+msgstr ""
+
+#: includes/settings.php:122
+msgid ""
+"Clave de servidor con la Geocoding API activada; se usa al importar locales "
+"para obtener sus coordenadas. Restríngela por IP, no por dominio: la llama "
+"PHP, no el navegador. Mejor aún, defínela en wp-config.php como "
+"LLAO_GEOCODING_API_KEY para que no quede en la base de datos."
+msgstr ""
+
+#: includes/locales-import.php:759
+msgid "Confirmar e importar"
+msgstr ""
+
+#: includes/settings.php:148
+msgid ""
+"Contenido que se muestra cuando no se encuentra una URL. La dirección rota "
+"se mantiene y la respuesta sigue siendo un 404; solo cambia lo que se pinta. "
+"Sin seleccionar, se usa la plantilla del tema."
+msgstr ""
+
+#: includes/locales-import.php:781
+msgid "Coordenadas"
+msgstr ""
+
+#: includes/meta-fields.php:102
+msgid "Domingo"
+msgstr ""
+
+#: includes/post-types.php:72
+msgid "Editar local"
+msgstr ""
+
+#: includes/taxonomies.php:46
+msgid "Editar país"
+msgstr ""
+
+#: includes/post-types.php:40
+msgid "Editar producto"
+msgstr ""
+
+#: includes/taxonomies.php:22
+msgid "Editar tipo"
+msgstr ""
+
+#: includes/locales-import.php:80
+msgid "El archivo está vacío o no se ha podido leer."
+msgstr ""
+
+#: includes/locales-import.php:198
+msgid "El archivo no contiene ninguna fila aprovechable."
+msgstr ""
+
+#. %s: nombre interno de la columna que falta.
+#: includes/locales-import.php:118
+#, php-format
+msgid ""
+"El archivo no tiene la columna obligatoria «%s». ¿Seguro que es la "
+"exportación de Perfiles de Empresa?"
+msgstr ""
+
+#: includes/locales-import.php:365
+msgid ""
+"El barrido superaría el tope de seguridad. Revisa el archivo o marca la "
+"casilla para continuar de todos modos."
+msgstr ""
+
+#: includes/locales-import.php:615
+msgid "El plan ha caducado. Vuelve a subir el archivo."
+msgstr ""
+
+#: blocks/vista-producto/render.php:265
+msgid "Elegir imagen"
+msgstr ""
+
+#: includes/locales-import.php:714
+msgid "Estos locales ya no vienen en el archivo"
+msgstr ""
+
+#: includes/locales-import.php:491
+msgid "Falta la clave de la Geocoding API."
+msgstr ""
+
+#: includes/locales-import.php:785
+msgid ""
+"Falta la clave de la Geocoding API. Defínela en wp-config.php como "
+"LLAO_GEOCODING_API_KEY o guárdala en Ajustes → Llaollao."
+msgstr ""
+
+#: includes/locales-import.php:703 includes/locales-import.php:723
+msgid "Filas saltadas"
+msgstr ""
+
+#: blocks/carta/render.php:116
+msgid "Filtrar por tipo"
+msgstr ""
+
+#. 1: resueltos, 2: pendientes.
+#: includes/locales-import.php:666
+#, php-format
+msgid "Geocodificados %1$d. Quedan %2$d pendientes."
+msgstr ""
+
+#: includes/locales-import.php:802
+msgid "Geocodificar pendientes"
+msgstr ""
+
+#. 1: estado devuelto por la API, 2: explicación de Google.
+#: includes/locales-import.php:544
+#, php-format
+msgid "Google ha respondido «%1$s»: %2$s Se detiene la geocodificación."
+msgstr ""
+
+#: includes/locales-import.php:753
+msgid "He revisado la lista y quiero continuar de todos modos."
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://bisiesto.es"
+msgstr ""
+
+#. 1: creados, 2: actualizados, 3: enviados a la papelera, 4: saltados.
+#: includes/locales-import.php:644
+#, php-format
+msgid ""
+"Importación terminada: %1$d creados, %2$d actualizados, %3$d a la papelera, "
+"%4$d filas saltadas."
+msgstr ""
+
+#: includes/locales-import.php:43
+msgid "Importar CSV"
+msgstr ""
+
+#: includes/locales-import.php:42 includes/locales-import.php:632
+msgid "Importar locales"
+msgstr ""
+
+#: includes/settings.php:91
+msgid "Integraciones"
+msgstr ""
+
+#: includes/locales-import.php:699
+msgid "Irán a la papelera"
+msgstr ""
+
+#: includes/meta-fields.php:99
+msgid "Jueves"
+msgstr ""
+
+#: includes/settings.php:112
+msgid "La constante LLAO_GEOCODING_API_KEY tiene preferencia sobre este campo."
+msgstr ""
+
+#: includes/settings.php:33
+msgid "Llaollao"
+msgstr ""
+
+#. Name of the plugin
+msgid "Llaollao Core"
+msgstr ""
+
+#: includes/post-types.php:68
+msgid "Local"
+msgstr ""
+
+#: includes/post-types.php:67 includes/post-types.php:69
+msgid "Locales"
+msgstr ""
+
+#. %d: locales pendientes de geocodificar.
+#: includes/locales-import.php:792
+msgid "Locales pendientes de geocodificar: %d"
+msgstr ""
+
+#: includes/meta-fields.php:96
+msgid "Lunes"
+msgstr ""
+
+#: includes/locales-import.php:172
+msgid "marcada como duplicada en Google"
+msgstr ""
+
+#: includes/meta-fields.php:97
+msgid "Martes"
+msgstr ""
+
+#: blocks/breadcrumbs/render.php:78
+msgid "Migas de pan"
+msgstr ""
+
+#: includes/meta-fields.php:98
+msgid "Miércoles"
+msgstr ""
+
+#: includes/post-types.php:77
+msgid "No hay locales en la papelera"
+msgstr ""
+
+#: blocks/carta/render.php:158
+msgid "No hay productos de este tipo."
+msgstr ""
+
+#: includes/post-types.php:45
+msgid "No hay productos en la papelera"
+msgstr ""
+
+#: includes/locales-import.php:673
+msgid "No resueltos:"
+msgstr ""
+
+#: includes/locales-import.php:599
+msgid "No se ha recibido ningún archivo."
+msgstr ""
+
+#: includes/post-types.php:76
+msgid "No se han encontrado locales"
+msgstr ""
+
+#: includes/post-types.php:44
+msgid "No se han encontrado productos"
+msgstr ""
+
+#: includes/locales-import.php:100
+msgid "No se han podido leer las cabeceras del archivo."
+msgstr ""
+
+#: includes/taxonomies.php:49
+msgid "Nombre del nuevo país"
+msgstr ""
+
+#: includes/taxonomies.php:25
+msgid "Nombre del nuevo tipo"
+msgstr ""
+
+#: includes/post-types.php:73
+msgid "Nuevo local"
+msgstr ""
+
+#: includes/post-types.php:41
+msgid "Nuevo producto"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Núcleo del proyecto Llaollao: registro de CPTs, taxonomías y funcionalidad "
+"propia del sitio."
+msgstr ""
+
+#: blocks/vista-producto-simple/render.php:151
+#: blocks/vista-producto/render.php:169
+msgid "Otros productos de la misma familia"
+msgstr ""
+
+#: includes/taxonomies.php:43 includes/taxonomies.php:44
+msgid "País"
+msgstr ""
+
+#: includes/taxonomies.php:42
+msgid "Países"
+msgstr ""
+
+#: includes/locales-import.php:707
+msgid "Países del archivo"
+msgstr ""
+
+#: includes/settings.php:135
+msgid "Primer nivel de las migas de pan en los productos."
+msgstr ""
+
+#: includes/post-types.php:36
+msgid "Producto"
+msgstr ""
+
+#: includes/post-types.php:35 includes/post-types.php:37
+msgid "Productos"
+msgstr ""
+
+#: includes/settings.php:75
+msgid "Página 404"
+msgstr ""
+
+#: includes/settings.php:67
+msgid "Página de Carta"
+msgstr ""
+
+#: includes/settings.php:53
+msgid "Páginas"
+msgstr ""
+
+#: includes/locales-import.php:686
+msgid "Revisa antes de importar"
+msgstr ""
+
+#: includes/locales-import.php:695
+msgid "Se actualizarán"
+msgstr ""
+
+#: includes/locales-import.php:691
+msgid "Se crearán"
+msgstr ""
+
+#: includes/locales-import.php:805
+msgid ""
+"Se procesan por tandas para no agotar el tiempo de ejecución de PHP; si "
+"quedan pendientes, vuelve a pulsar."
+msgstr ""
+
+#: includes/locales-import.php:162
+msgid "sin código de tienda"
+msgstr ""
+
+#: includes/locales-import.php:768
+msgid ""
+"Sube la exportación en CSV de Perfiles de Empresa de Google. No se tocará "
+"nada hasta que revises el resumen y confirmes."
+msgstr ""
+
+#: includes/locales-import.php:772
+msgid "Subir y revisar"
+msgstr ""
+
+#: includes/meta-fields.php:101
+msgid "Sábado"
+msgstr ""
+
+#: includes/taxonomies.php:19 includes/taxonomies.php:20
+msgid "Tipo"
+msgstr ""
+
+#: includes/taxonomies.php:18
+msgid "Tipos"
+msgstr ""
+
+#: includes/taxonomies.php:45
+msgid "Todos los países"
+msgstr ""
+
+#: includes/taxonomies.php:21
+msgid "Todos los tipos"
+msgstr ""
+
+#: includes/post-types.php:74
+msgid "Ver local"
+msgstr ""
+
+#: includes/post-types.php:42
+msgid "Ver producto"
+msgstr ""
+
+#: blocks/vista-producto/render.php:278
+msgid "Ver recurso %d"
+msgstr ""
+
+#: includes/meta-fields.php:100
+msgid "Viernes"
+msgstr ""
+
+#: blocks/vista-producto-simple/render.php:123
+#: blocks/vista-producto/render.php:145 blocks/vista-producto/render.php:171
+msgid "Volver"
+msgstr ""
+
+#: includes/settings.php:131 includes/settings.php:144
+msgid "— Selecciona una página —"
+msgstr ""
