@@ -87,7 +87,7 @@
    transform: rotate(180deg);
    flex: 0 0 auto;
    margin: 0;
-   font-family: var(--wp--preset--font-family--bree);
+   font-family: var(--wp--preset--font-family--familjen-grotesk);
    font-size: var(--wp--preset--font-size--display, 130px);
    font-weight: 700;
    line-height: 1;

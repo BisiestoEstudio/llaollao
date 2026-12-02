@@ -6,7 +6,7 @@ import {
 	MediaUpload,
 	MediaUploadCheck,
 } from '@wordpress/block-editor';
-import { PanelBody, Button } from '@wordpress/components';
+import { PanelBody, Button, TextControl } from '@wordpress/components';
 import { __ } from '@wordpress/i18n';
 import metadata from '../block.json';
 
@@ -55,6 +55,13 @@ registerBlockType( metadata.name, {
 								) }
 							/>
 						</MediaUploadCheck>
+						<TextControl
+							label={ __( 'O pega una URL externa (Bunny)', 'bisiesto' ) }
+							help={ __( 'URL directa del MP4 (p. ej. de Bunny: https://vz-xxxx.b-cdn.net/ID/play_720p.mp4).', 'bisiesto' ) }
+							type="url"
+							value={ videoUrl || '' }
+							onChange={ ( v ) => setAttributes( { videoUrl: v, videoId: undefined } ) }
+						/>
 					</PanelBody>
 
 					<PanelBody title={ __( 'Vídeo (móvil, opcional)', 'bisiesto' ) } initialOpen={ false }>
@@ -91,6 +98,13 @@ registerBlockType( metadata.name, {
 								) }
 							/>
 						</MediaUploadCheck>
+						<TextControl
+							label={ __( 'O pega una URL externa (Bunny)', 'bisiesto' ) }
+							help={ __( 'URL directa del MP4 (p. ej. de Bunny: https://vz-xxxx.b-cdn.net/ID/play_720p.mp4).', 'bisiesto' ) }
+							type="url"
+							value={ videoMobileUrl || '' }
+							onChange={ ( v ) => setAttributes( { videoMobileUrl: v, videoMobileId: undefined } ) }
+						/>
 					</PanelBody>
 
 					<PanelBody title={ __( 'Portada (opcional)', 'bisiesto' ) } initialOpen={ false }>

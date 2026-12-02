@@ -76,7 +76,7 @@
 .wp-block-llaollao-vista-producto-simple .llao-vp__familia {
 	margin: 0 0 1.5rem;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-1, 75px);
 	font-weight: 700;
 	line-height: 1.1;
@@ -171,7 +171,7 @@
 .wp-block-llaollao-vista-producto-simple .llao-vp__title {
 	margin: 0 0 1rem;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-3, 30px);
 	font-weight: 700;
 	line-height: 1.2;
@@ -193,7 +193,7 @@
 	justify-content: space-between;
 	gap: 1rem;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-4, 24px);
 	font-weight: 400;
 }

@@ -162,7 +162,7 @@ header.wp-block-template-part.is-over-hero {
 .site-header__menu-list a {
 	text-decoration: none;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-2-cards);
 	font-weight: 400;
 }
@@ -341,7 +341,7 @@ header.wp-block-template-part.is-over-hero {
 	min-height: 33vh;
 	text-decoration: none;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-2-cards);
 	font-weight: 700;
 }

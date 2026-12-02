@@ -12,6 +12,7 @@
 	var MediaUploadCheck = be.MediaUploadCheck;
 	var PanelBody = wp.components.PanelBody;
 	var Button = wp.components.Button;
+	var TextControl = wp.components.TextControl;
 	var __ = wp.i18n.__;
 	var el = wp.element.createElement;
 	var Fragment = wp.element.Fragment;
@@ -78,7 +79,16 @@
 							);
 						},
 					} )
-				)
+				),
+				el( TextControl, {
+					label: __( 'O pega una URL externa (Bunny)', 'bisiesto' ),
+					help: __( 'URL directa del MP4 (p. ej. de Bunny: https://vz-xxxx.b-cdn.net/ID/play_720p.mp4).', 'bisiesto' ),
+					type: 'url',
+					value: videoUrl || '',
+					onChange: function ( v ) {
+						setAttributes( { videoUrl: v, videoId: undefined } );
+					},
+				} )
 			);
 
 			var videoMobilePanel = el(
@@ -131,7 +141,16 @@
 							);
 						},
 					} )
-				)
+				),
+				el( TextControl, {
+					label: __( 'O pega una URL externa (Bunny)', 'bisiesto' ),
+					help: __( 'URL directa del MP4 (p. ej. de Bunny: https://vz-xxxx.b-cdn.net/ID/play_720p.mp4).', 'bisiesto' ),
+					type: 'url',
+					value: videoMobileUrl || '',
+					onChange: function ( v ) {
+						setAttributes( { videoMobileUrl: v, videoMobileId: undefined } );
+					},
+				} )
 			);
 
 			var posterPanel = el(

@@ -37,7 +37,7 @@ details[open] .faq__summary {
 .faq__summary::-webkit-details-marker { display: none; }
 .faq__summary::marker               { content: none; }
 .faq__question {
-    font-family: var( --wp--preset--font-family--bree );
+    font-family: var( --wp--preset--font-family--familjen-grotesk );
     font-size:   var( --wp--preset--font-size--h-4 );
     font-weight: 400;
     flex: 1;

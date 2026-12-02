@@ -122,7 +122,7 @@ h5,
 
 .single-post__title {
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-1);
 }
 
@@ -149,6 +149,26 @@ h5,
 .single-post__content blockquote,
 .single-post__content figcaption {
 	font-family: var(--wp--preset--font-family--souvenir-std);
+}
+
+.taxonomy-post_tag.single-post__tags.wp-block-post-terms {
+	display: flex;
+	justify-content: center;
+	padding-top: 0.5rem;
+	padding-bottom: 0.5rem;
+}
+
+.taxonomy-post_tag.single-post__tags.wp-block-post-terms a {
+	color: var(--wp--preset--color--verde);
+}
+
+.single-post .single-post__content ul {
+	margin-bottom: 1rem;
+}
+
+.single-post > .single-post__content > p,
+.single-post > .single-post__content > ul li{
+	line-height: 1.5;
 }
 
 .single-post__image {
@@ -342,7 +362,7 @@ h5,
 	border-radius: 100px;
 	border: 1px solid var(--wp--preset--color--marron);
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	line-height: normal;
 	text-decoration: none;
 	background-color: transparent;
@@ -926,7 +946,7 @@ input[type="checkbox"]:focus-visible {
 	margin-bottom: 2.5rem;
 	text-align: center;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 }
 
 .blog-home__layout {
@@ -1090,7 +1110,7 @@ input[type="checkbox"]:focus-visible {
 
 .post-card__title {
 	margin: 0.75rem 0;
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-3);
 	font-weight: 400;
 }
@@ -1132,3 +1152,11 @@ input[type="checkbox"]:focus-visible {
 }
 
 @media (max-width: 960px) {}
+/* Bree se sustituyó por Familjen Grotesk: alias para el contenido antiguo guardado con el preset "bree". */
+:root {
+	--wp--preset--font-family--bree: var(--wp--preset--font-family--familjen-grotesk);
+}
+
+.has-bree-font-family {
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
+}

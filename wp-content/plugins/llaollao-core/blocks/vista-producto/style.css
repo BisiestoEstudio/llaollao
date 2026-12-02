@@ -160,7 +160,7 @@
 .wp-block-llaollao-vista-producto .llao-vista__title {
 	margin: 0 0 1rem;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-weight: 700;
 }
 
@@ -198,7 +198,7 @@
 	color: var(--wp--preset--color--marron);
 	font-weight: 400;
 	font-size: var(--wp--preset--font-size--h-4);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 }
 
 .wp-block-llaollao-vista-producto .llao-vista__alergenos-label::-webkit-details-marker {

@@ -164,80 +164,80 @@
 					]
 				},
 				{
-					"fontFamily": "Bree, sans-serif",
-					"name": "Bree",
-					"slug": "bree",
+					"fontFamily": "Familjen Grotesk, sans-serif",
+					"name": "Familjen Grotesk",
+					"slug": "familjen-grotesk",
 					"fontFace": [
 						{
-							"fontFamily": "Bree",
-							"fontWeight": "100",
-							"fontStyle": "normal",
-							"fontDisplay": "swap",
-							"src": [
-								"file:./assets/fonts/BreeThin.woff"
-							]
-						},
-						{
-							"fontFamily": "Bree",
-							"fontWeight": "100",
-							"fontStyle": "italic",
-							"fontDisplay": "swap",
-							"src": [
-								"file:./assets/fonts/BreeOblique_Thin.woff"
-							]
-						},
-						{
-							"fontFamily": "Bree",
-							"fontWeight": "300",
-							"fontStyle": "normal",
-							"fontDisplay": "swap",
-							"src": [
-								"file:./assets/fonts/BreeLight.woff"
-							]
-						},
-						{
-							"fontFamily": "Bree",
-							"fontWeight": "300",
-							"fontStyle": "italic",
-							"fontDisplay": "swap",
-							"src": [
-								"file:./assets/fonts/BreeOblique_Light.woff"
-							]
-						},
-						{
-							"fontFamily": "Bree",
+							"fontFamily": "Familjen Grotesk",
 							"fontWeight": "400",
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/BreeRegular.woff"
+								"file:./assets/fonts/FamiljenGrotesk-Regular.woff"
 							]
 						},
 						{
-							"fontFamily": "Bree",
+							"fontFamily": "Familjen Grotesk",
 							"fontWeight": "400",
 							"fontStyle": "italic",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/BreeOblique_Reg.woff"
+								"file:./assets/fonts/FamiljenGrotesk-Italic.woff"
 							]
 						},
 						{
-							"fontFamily": "Bree",
+							"fontFamily": "Familjen Grotesk",
+							"fontWeight": "500",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/FamiljenGrotesk-Medium.woff"
+							]
+						},
+						{
+							"fontFamily": "Familjen Grotesk",
+							"fontWeight": "500",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/FamiljenGrotesk-MediumItalic.woff"
+							]
+						},
+						{
+							"fontFamily": "Familjen Grotesk",
+							"fontWeight": "600",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/FamiljenGrotesk-SemiBold.woff"
+							]
+						},
+						{
+							"fontFamily": "Familjen Grotesk",
+							"fontWeight": "600",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/FamiljenGrotesk-SemiBoldItalic.woff"
+							]
+						},
+						{
+							"fontFamily": "Familjen Grotesk",
 							"fontWeight": "700",
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/BreeBold.woff"
+								"file:./assets/fonts/FamiljenGrotesk-Bold.woff"
 							]
 						},
 						{
-							"fontFamily": "Bree",
+							"fontFamily": "Familjen Grotesk",
 							"fontWeight": "700",
 							"fontStyle": "italic",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/BreeOblique_Bold.woff"
+								"file:./assets/fonts/FamiljenGrotesk-BoldItalic.woff"
 							]
 						}
 					]
@@ -409,7 +409,7 @@
 			},
 			"h1": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--bree)",
+					"fontFamily": "var(--wp--preset--font-family--familjen-grotesk)",
 					"fontSize": "clamp(40px, 5.83vw + 5px, 75px)",
 					"lineHeight": "1.15",
 					"fontWeight": "700"
@@ -417,7 +417,7 @@
 			},
 			"h2": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--bree)",
+					"fontFamily": "var(--wp--preset--font-family--familjen-grotesk)",
 					"fontSize": "clamp(32px, 4.67vw + 4px, 60px)",
 					"lineHeight": "1.15",
 					"fontWeight": "700"
@@ -425,7 +425,7 @@
 			},
 			"h3": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--bree)",
+					"fontFamily": "var(--wp--preset--font-family--familjen-grotesk)",
 					"fontSize": "clamp(24px, 1vw + 18px, 30px)",
 					"lineHeight": "1.2",
 					"fontWeight": "700"
@@ -433,7 +433,7 @@
 			},
 			"h4": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--bree)",
+					"fontFamily": "var(--wp--preset--font-family--familjen-grotesk)",
 					"fontSize": "clamp(20px, 0.67vw + 16px, 24px)",
 					"lineHeight": "1.2",
 					"fontWeight": "700"
@@ -441,7 +441,7 @@
 			},
 			"h5": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--bree)",
+					"fontFamily": "var(--wp--preset--font-family--familjen-grotesk)",
 					"fontSize": "18px",
 					"lineHeight": "1.4",
 					"fontWeight": "700"

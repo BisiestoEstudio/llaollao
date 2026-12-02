@@ -69,7 +69,7 @@
 	border: 1px solid var(--wp--preset--color--marron);
 	border-radius: 100px;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: 16px;
 	font-weight: 500;
 	white-space: nowrap;
@@ -168,7 +168,7 @@
 	border: 0;
 	background: none;
 	color: var(--wp--preset--color--crema);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-4);
 	font-weight: 400;
 	text-align: left;
@@ -224,7 +224,7 @@
 .wp-block-llaollao-locales .llao-locales__title {
 	margin: 0 0 0.5rem;
 	color: var(--wp--preset--color--marron);
-	font-family: var(--wp--preset--font-family--bree);
+	font-family: var(--wp--preset--font-family--familjen-grotesk);
 	font-size: var(--wp--preset--font-size--h-3);
 	line-height: 110%;
 }

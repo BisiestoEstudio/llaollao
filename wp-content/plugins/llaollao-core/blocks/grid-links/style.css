@@ -48,7 +48,7 @@ a.llao-grid-links__item:hover .llao-grid-links__img {
 
 .wp-block-llaollao-grid-links .llao-grid-links__text {
    position: relative;
-   font-family:  var( --wp--preset--font-family--bree );
+   font-family:  var( --wp--preset--font-family--familjen-grotesk );
    font-size:    34px;
    font-weight:  700;
    line-height:  1.2;
